@@ -1,0 +1,201 @@
+$date
+	Wed Dec 23 11:01:30 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_digital_controller $end
+$var wire 1 ! output_y $end
+$var reg 1 " bad $end
+$var reg 1 # enable $end
+$var reg 1 $ input_a $end
+$var reg 1 % input_b $end
+$var reg 2048 & path [2047:0] $end
+$var reg 1 ' reset $end
+$var integer 32 ( c [31:0] $end
+$var integer 32 ) chars [31:0] $end
+$var integer 32 * col [31:0] $end
+$var integer 32 + failed [31:0] $end
+$var integer 32 , fd [31:0] $end
+$var integer 32 - i [31:0] $end
+$var integer 32 . passed [31:0] $end
+$var integer 32 / rejected [31:0] $end
+$var integer 32 0 total [31:0] $end
+$scope module dut $end
+$var wire 1 # enable $end
+$var wire 1 $ input_a $end
+$var wire 1 % input_b $end
+$var wire 1 ! output_y $end
+$var wire 1 ' reset $end
+$upscope $end
+$scope task check_row $end
+$upscope $end
+$scope task read_row $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 0
+b0 /
+b0 .
+b110 -
+b10000000000000000000000000000011 ,
+b0 +
+b101 *
+b1101 )
+b1010 (
+0'
+b11010010110111001110000011101010111010001110011001011110110111101110010011010010110011101101001011011100110000101101100001011110111000001110010011000010110001101110100011010010110001101100101001011010110010001100001011101000110000100101110011000110111001101110110 &
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1%
+b10 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1 .
+#20000
+0%
+1$
+b11 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b10 .
+#30000
+1%
+b100 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b11 .
+#40000
+0%
+0$
+1#
+b101 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b100 .
+#50000
+1%
+b110 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b101 .
+#60000
+0%
+1$
+b111 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b110 .
+#70000
+1!
+1%
+b1000 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b111 .
+#80000
+0!
+0%
+0$
+0#
+1'
+b1001 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1000 .
+#90000
+1%
+b1010 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1001 .
+#100000
+0%
+1$
+b1011 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1010 .
+#110000
+1%
+b1100 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1011 .
+#120000
+0%
+0$
+1#
+b1101 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1100 .
+#130000
+1%
+b1110 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1101 .
+#140000
+0%
+1$
+b1111 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1110 .
+#150000
+1!
+1%
+b10000 0
+b1010 (
+b1101 )
+b101 *
+b110 -
+b1111 .
+#160000
+b11111111111111111111111111111111 (
+b0 )
+b0 *
+b110 -
+b1 +

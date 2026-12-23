@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 of 16 rows match expected_output,"pass=16 fail=0 rejected=0",PASS,results/T01_normal.log
+T02,Missing or empty input,Row with blank input_a is rejected and not replaced,"rejected=1 (S_MISS); empty file gave NO DATA",PASS,results/T02_missing.log; results/T02b_empty.log
+T03,Constraint violation,Row with input_a=2 is rejected,"rejected=1 (S_BAD)",PASS,results/T03_violation.log

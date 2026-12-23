@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "compile",
+      "type": "shell",
+      "command": "iverilog -g2012 -Wall -o results/sim.vvp src/digital_controller.v tb/tb_digital_controller.v",
+      "problemMatcher": []
+    },
+    {
+      "label": "test: normal",
+      "type": "shell",
+      "command": "vvp -l results/T01_normal.log results/sim.vvp +CSV=inputs/original/practice-data.csv",
+      "dependsOn": "compile",
+      "problemMatcher": []
+    },
+    {
+      "label": "test: missing",
+      "type": "shell",
+      "command": "vvp -l results/T02_missing.log results/sim.vvp +CSV=inputs/synthetic/missing-input.csv",
+      "dependsOn": "compile",
+      "problemMatcher": []
+    },
+    {
+      "label": "test: empty",
+      "type": "shell",
+      "command": "vvp -l results/T02b_empty.log results/sim.vvp +CSV=inputs/synthetic/empty.csv",
+      "dependsOn": "compile",
+      "problemMatcher": []
+    },
+    {
+      "label": "test: violation",
+      "type": "shell",
+      "command": "vvp -l results/T03_violation.log results/sim.vvp +CSV=inputs/synthetic/constraint-violation.csv",
+      "dependsOn": "compile",
+      "problemMatcher": []
+    },
+    {
+      "label": "run all tests",
+      "dependsOn": ["test: missing", "test: empty", "test: violation", "test: normal"],
+      "dependsOrder": "sequence",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}

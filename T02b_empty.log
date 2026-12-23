@@ -1,0 +1,4 @@
+VCD info: dumpfile results/waveform.vcd opened for output.
+SUMMARY: rows=0 pass=0 fail=0 rejected=0
+RESULT: NO DATA
+tb/tb_digital_controller.v:88: $finish called at 0 (1ps)

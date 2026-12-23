@@ -1,0 +1,5 @@
+VCD info: dumpfile results/waveform.vcd opened for output.
+REJECT S_MISS: missing or non-binary value (reset='0' enable='1' a='' b='1' expected='1')
+SUMMARY: rows=1 pass=0 fail=0 rejected=1
+RESULT: NOT PASSED
+tb/tb_digital_controller.v:88: $finish called at 0 (1ps)
